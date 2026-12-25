@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Composite\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2014-10-26 17:05+0000\n"
-"PO-Revision-Date: 2026-04-01 00:40+0000\n"
+"PO-Revision-Date: 2026-12-20 11:42+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-video/plugin-video-composite_for_plex/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Description"
 msgid "Browse and play video, music and photo media files managed by Plex Media Server.[CR][CR]Fork of PleXBMC by Hippojay"
@@ -31,11 +31,11 @@ msgstr "¿Confirmar la eliminación del archivo?"
 
 msgctxt "#30001"
 msgid "Delete this item? This action will delete media and associated data files."
-msgstr "¿Borrar este elemento? Esta acción eliminará los archivos de medios y sus datos asociados."
+msgstr "¿Borrar este elemento? Esta acción eliminará los archivos de contenido y sus datos asociados."
 
 msgctxt "#30002"
 msgid "Plex Online"
-msgstr "Plex en línea"
+msgstr "Plex en Línea"
 
 msgctxt "#30003"
 msgid "About to install"
@@ -47,11 +47,11 @@ msgstr "Este complemento ya está instalado"
 
 msgctxt "#30005"
 msgid "Switch Failed"
-msgstr "Cambiar ha fallado"
+msgstr "Error al Cambiar"
 
 msgctxt "#30006"
 msgid "Sign Out"
-msgstr "Cerrar sesión"
+msgstr "Cerrar Sesión"
 
 msgctxt "#30007"
 msgid "To sign out you must be logged in as an admin user. Switch user and try again"
@@ -63,12 +63,12 @@ msgstr "myPlex"
 
 msgctxt "#30009"
 msgid "You are currently signed into myPlex. Are you sure you want to sign out?"
-msgstr "Actualmente está conectado a myPlex. ¿Seguro que quiere cerrar la sesión?"
+msgstr "Sesión iniciada en myPlex. ¿Seguro que se quiere cerrar la sesión?"
 
 #  30010
 msgctxt "#30011"
 msgid "You are not currently logged into myPlex. Continue to sign in, or cancel to return"
-msgstr "Actualmente no has iniciado sesión en myPlex. Continuar iniciando sesión o cancelar para regresar"
+msgstr "No hay ninguna sesión iniciada en myPlex. Continuar iniciando sesión o cancelar para regresar"
 
 msgctxt "#30012"
 msgid "To access these screens you must be logged in as an admin user. Switch user and try again"
@@ -84,19 +84,19 @@ msgstr "No visto"
 
 msgctxt "#30015"
 msgid "Recently Aired"
-msgstr "Emitido recientemente"
+msgstr "Emitido Recientemente"
 
 msgctxt "#30016"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#30017"
 msgid "Recently Viewed Episodes"
-msgstr "Episodios vistos recientemente"
+msgstr "Episodios Vistos Recientemente"
 
 msgctxt "#30018"
 msgid "Recently Viewed Shows"
-msgstr "Programas vistos recientemente"
+msgstr "Programas Vistos Recientemente"
 
 msgctxt "#30019"
 msgid "On Deck"
@@ -108,7 +108,7 @@ msgstr "Por colección"
 
 msgctxt "#30021"
 msgid "By First Letter"
-msgstr "Por primera letra"
+msgstr "Por Primera Letra"
 
 msgctxt "#30022"
 msgid "By Genre"
@@ -120,7 +120,7 @@ msgstr "Por año"
 
 msgctxt "#30024"
 msgid "By Content Rating"
-msgstr "Por valoración de contenido"
+msgstr "Por Valoración de Contenido"
 
 msgctxt "#30025"
 msgid "By Folder"
@@ -156,7 +156,7 @@ msgstr "Por colección"
 
 msgctxt "#30033"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#30034"
 msgid "By Folder"
@@ -184,15 +184,15 @@ msgstr "No visto"
 
 msgctxt "#30040"
 msgid "Recently Released"
-msgstr "Recién publicado"
+msgstr "Recién Publicado"
 
 msgctxt "#30041"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#30042"
 msgid "Recently Viewed"
-msgstr "Visto recientemente"
+msgstr "Visto Recientemente"
 
 msgctxt "#30043"
 msgid "On Deck"
@@ -220,7 +220,7 @@ msgstr "Por director"
 
 msgctxt "#30049"
 msgid "By Starring Actor"
-msgstr "Por actor protagonista"
+msgstr "Por Actor Protagonista"
 
 msgctxt "#30050"
 msgid "By Country"
@@ -228,7 +228,7 @@ msgstr "Por país"
 
 msgctxt "#30051"
 msgid "By Content Rating"
-msgstr "Por valoración de contenido"
+msgstr "Por Valoración de Contenido"
 
 msgctxt "#30052"
 msgid "By Rating"
@@ -240,7 +240,7 @@ msgstr "Por resolución"
 
 msgctxt "#30054"
 msgid "By First Letter"
-msgstr "Por primera letra"
+msgstr "Por Primera Letra"
 
 msgctxt "#30055"
 msgid "By Folder"
@@ -260,15 +260,15 @@ msgstr "Por año"
 
 msgctxt "#30059"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#30060"
 msgid "Camera Make"
-msgstr "Marca de cámara"
+msgstr "Marca de Cámara"
 
 msgctxt "#30061"
 msgid "Camera Model"
-msgstr "Modelo de cámara"
+msgstr "Modelo de Cámara"
 
 msgctxt "#30062"
 msgid "Aperture"
@@ -276,7 +276,7 @@ msgstr "Apertura"
 
 msgctxt "#30063"
 msgid "Shutter Speed"
-msgstr "Velocidad del obturador"
+msgstr "Velocidad del Obturador"
 
 msgctxt "#30064"
 msgid "ISO"
@@ -308,7 +308,7 @@ msgstr "Continuar"
 
 msgctxt "#30071"
 msgid "Select media to play"
-msgstr "Seleccionar medio a reproducir"
+msgstr "Seleccionar contenido a reproducir"
 
 msgctxt "#30072"
 msgid "Select subtitle"
@@ -328,7 +328,7 @@ msgstr "Lista de servidores conocidos"
 
 msgctxt "#30076"
 msgid "Switch User"
-msgstr "Cambiar de usuario"
+msgstr "Cambiar de Usuario"
 
 msgctxt "#30077"
 msgid "Enter PIN"
@@ -352,11 +352,11 @@ msgstr "Iniciar sesión"
 
 msgctxt "#30082"
 msgid "Display Servers"
-msgstr "Mostrar servidores"
+msgstr "Mostrar Servidores"
 
 msgctxt "#30083"
 msgid "Refresh Data"
-msgstr "Actualizar datos"
+msgstr "Actualizar Datos"
 
 msgctxt "#30084"
 msgid "Channels"
@@ -368,7 +368,7 @@ msgstr "Listas de reproducción"
 
 msgctxt "#30086"
 msgid "Play Transcoded"
-msgstr "Reproducir transcodificado"
+msgstr "Reproducir Transcodificado"
 
 msgctxt "#30087"
 msgid "All episodes"
@@ -389,7 +389,7 @@ msgstr "Sin reproducir"
 # ##### SETTINGS
 msgctxt "#30500"
 msgid "Primary Server Address"
-msgstr "Dirección del servidor principal"
+msgstr "Dirección del Servidor Principal"
 
 msgctxt "#30501"
 msgid "Stream from PMS"
@@ -405,11 +405,11 @@ msgstr "Activar menús de filtro adicionales"
 
 msgctxt "#30504"
 msgid "Server Discovery"
-msgstr "Búsqueda de servidores"
+msgstr "Búsqueda de Servidores"
 
 msgctxt "#30505"
 msgid "PMS Username: "
-msgstr "Nombre de usuario PMS: "
+msgstr "Nombre de Usuario PMS: "
 
 msgctxt "#30506"
 msgid "PMS Password: "
@@ -417,7 +417,7 @@ msgstr "Contraseña PMS: "
 
 msgctxt "#30507"
 msgid "Always Transcode"
-msgstr "Transcodificar siempre"
+msgstr "Transcodificar Siempre"
 
 msgctxt "#30508"
 msgid "Transcode format "
@@ -469,11 +469,11 @@ msgstr "Wake On LAN"
 
 msgctxt "#30520"
 msgid "Look and Feel"
-msgstr "Aspecto y comportamiento"
+msgstr "Aspecto y Comportamiento"
 
 msgctxt "#30521"
 msgid "Skin Home Shelf"
-msgstr "Parrilla de Inicio del skin"
+msgstr "Parrilla de Inicio del Skin"
 
 msgctxt "#30522"
 msgid "Advanced"
@@ -501,7 +501,7 @@ msgstr "¿Se requiere autenticación?"
 
 msgctxt "#30528"
 msgid "Load External Subtitles?"
-msgstr "¿Cargar subtítulos externos?"
+msgstr "¿Cargar Subtítulos Externos?"
 
 msgctxt "#30529"
 msgid "Always display subtitles?"
@@ -509,7 +509,7 @@ msgstr "¿Mostrar siempre subtítulos?"
 
 msgctxt "#30530"
 msgid "Port Number"
-msgstr "Número de puerto"
+msgstr "Número de Puerto"
 
 msgctxt "#30531"
 msgid "Use PMS localisation settings"
@@ -553,7 +553,7 @@ msgstr "Calidad"
 
 msgctxt "#30541"
 msgid "Proxy Port"
-msgstr "Puerto proxy"
+msgstr "Puerto Proxy"
 
 msgctxt "#30542"
 msgid "Plex Channel View"
@@ -561,7 +561,7 @@ msgstr "Vista de Canal Plex"
 
 msgctxt "#30543"
 msgid "Flatten TV Shows"
-msgstr "Aplanar programas de TV"
+msgstr "Aplanar Programas de TV"
 
 msgctxt "#30544"
 msgid "Server MAC address"
@@ -590,11 +590,11 @@ msgstr "Omitir imágenes (miniaturas, fanart)"
 
 msgctxt "#30551"
 msgid "Skip Media Flags"
-msgstr "Omitir insignias multimedias"
+msgstr "Omitir Insignias Multimedias"
 
 msgctxt "#30552"
 msgid "Skip Context Menus"
-msgstr "Omitir menús contextuales"
+msgstr "Omitir Menús Contextuales"
 
 msgctxt "#30553"
 msgid "Off"
@@ -606,7 +606,7 @@ msgstr "Bonjour"
 
 msgctxt "#30556"
 msgid "Play TV Theme Music"
-msgstr "Reproducir tema musical de TV"
+msgstr "Reproducir Tema Musical de TV"
 
 msgctxt "#30557"
 msgid "Select audio output"
@@ -638,7 +638,7 @@ msgstr "AFP"
 
 msgctxt "#30564"
 msgid "NAS Username"
-msgstr "Nombre de usuario del NAS"
+msgstr "Nombre de Usuario del NAS"
 
 msgctxt "#30565"
 msgid "NAS password"
@@ -646,7 +646,7 @@ msgstr "Contraseña del NAS"
 
 msgctxt "#30566"
 msgid "NAS Root Folder"
-msgstr "Carpeta raíz del NAS"
+msgstr "Carpeta Raíz del NAS"
 
 msgctxt "#30567"
 msgid "Plex Control"
@@ -654,11 +654,11 @@ msgstr "Control de Plex"
 
 msgctxt "#30568"
 msgid "Subtitle Size"
-msgstr "Tamaño de subtítulos"
+msgstr "Tamaño de Subtítulos"
 
 msgctxt "#30569"
 msgid "Audio Boost"
-msgstr "Potenciador de audio"
+msgstr "Potenciador de Audio"
 
 msgctxt "#30570"
 msgid "Auto (GDM)"
@@ -666,15 +666,15 @@ msgstr "Auto (GDM)"
 
 msgctxt "#30571"
 msgid "Current Master Server"
-msgstr "Servidor principal actual"
+msgstr "Servidor Principal Actual"
 
 msgctxt "#30572"
 msgid "Current Master Server"
-msgstr "Servidor principal actual"
+msgstr "Servidor Principal Actual"
 
 msgctxt "#30573"
 msgid "Recently Added"
-msgstr "Añadido recientemente"
+msgstr "Añadido Recientemente"
 
 msgctxt "#30574"
 msgid "On Deck"
@@ -682,15 +682,15 @@ msgstr "En progreso"
 
 msgctxt "#30575"
 msgid "Force Skin Views"
-msgstr "Forzar vistas del skin"
+msgstr "Forzar Vistas del Skin"
 
 msgctxt "#30576"
 msgid "Skin Name"
-msgstr "Nombre del skin"
+msgstr "Nombre del Skin"
 
 msgctxt "#30577"
 msgid "Movie View"
-msgstr "Vista de la película"
+msgstr "Vista de la Película"
 
 msgctxt "#30578"
 msgid "TV View"
@@ -698,31 +698,31 @@ msgstr "Vista TV"
 
 msgctxt "#30579"
 msgid "Season View"
-msgstr "Vista de temporada"
+msgstr "Vista de Temporada"
 
 msgctxt "#30580"
 msgid "Episode View"
-msgstr "Vista del episodio"
+msgstr "Vista del Episodio"
 
 msgctxt "#30581"
 msgid "Music View"
-msgstr "Vista de la música"
+msgstr "Vista de la Música"
 
 msgctxt "#30582"
 msgid "Enable Movie Shelf"
-msgstr "Activar parrilla de películas"
+msgstr "Activar Parrilla de Películas"
 
 msgctxt "#30583"
 msgid "Enable TV Shelf"
-msgstr "Activar parrilla de TV"
+msgstr "Activar Parrilla de TV"
 
 msgctxt "#30584"
 msgid "Enable Music Shelf"
-msgstr "Activar parrilla de música"
+msgstr "Activar Parrilla de Música"
 
 msgctxt "#30585"
 msgid "Enable Channel Shelf"
-msgstr "Activar parrilla de canales"
+msgstr "Activar Parrilla de Canales"
 
 msgctxt "#30586"
 msgid "Content filter"
@@ -754,7 +754,7 @@ msgstr "Usar menú para secciones compartidas"
 
 msgctxt "#30593"
 msgid "Cache Data"
-msgstr "Datos de caché"
+msgstr "Datos de Caché"
 
 msgctxt "#30594"
 msgid "Manual"
@@ -794,7 +794,7 @@ msgstr "Nombre"
 
 msgctxt "#30603"
 msgid "Disable 'All Episodes'"
-msgstr "Desactivar 'Todos los episodios"
+msgstr "Desactivar 'Todos los Episodios'"
 
 msgctxt "#30604"
 msgid "Enable Kodi view cache"
@@ -806,7 +806,7 @@ msgstr "Gestionar myPlex"
 
 msgctxt "#30606"
 msgid "Prefer Season artwork"
-msgstr "Preferir ilustración de temporada"
+msgstr "Preferir arte de temporada"
 
 msgctxt "#30607"
 msgid "Hide Unique Information in log"
@@ -882,7 +882,7 @@ msgstr "No se puede iniciar sesión"
 
 msgctxt "#30625"
 msgid "From your computer, go to %s and enter the code below"
-msgstr "Desde tu ordenador, ve a %s e introduce el siguiente código"
+msgstr "Desde el ordenador, ir a %s e introducir el siguiente código"
 
 msgctxt "#30626"
 msgid "Successfully signed in"
@@ -912,7 +912,7 @@ msgstr "Salir"
 #  30633
 msgctxt "#30634"
 msgid "Enter your myPlex details below"
-msgstr "Introduzca sus datos de myPlex a continuación"
+msgstr "Introducir los datos de myPlex a continuación"
 
 #  30635
 msgctxt "#30636"
@@ -933,11 +933,11 @@ msgstr "Introducir valor"
 
 msgctxt "#30640"
 msgid "Transcode Profile"
-msgstr "Perfil de transcodificación"
+msgstr "Perfil de Transcodificación"
 
 msgctxt "#30641"
 msgid "Transcode Profiles"
-msgstr "Perfiles de transcodificación"
+msgstr "Perfiles de Transcodificación"
 
 msgctxt "#30642"
 msgid "Offline"
@@ -957,11 +957,11 @@ msgstr "SSL"
 
 msgctxt "#30646"
 msgid "Not Secure"
-msgstr "No seguro"
+msgstr "No Seguro"
 
 msgctxt "#30647"
 msgid "Certificate Verification"
-msgstr "Verificación de certificado"
+msgstr "Verificación de Certificado"
 
 msgctxt "#30648"
 msgid "Message"
@@ -973,11 +973,11 @@ msgstr "vacío"
 
 msgctxt "#30650"
 msgid "Server Discovery"
-msgstr "Búsqueda de servidores"
+msgstr "Búsqueda de Servidores"
 
 msgctxt "#30651"
 msgid "Please wait..."
-msgstr "Por favor, espere..."
+msgstr "Esperando..."
 
 msgctxt "#30652"
 msgid "myPlex discovery..."
@@ -1013,7 +1013,7 @@ msgstr "Transcodificar > 8 bits"
 
 msgctxt "#30660"
 msgid "Device Name"
-msgstr "Nombre del dispositivo"
+msgstr "Nombre del Dispositivo"
 
 msgctxt "#30661"
 msgid "Cache"
@@ -1021,7 +1021,7 @@ msgstr "Caché"
 
 msgctxt "#30662"
 msgid "Server Cache TTL (minutes)"
-msgstr "TTL de caché del servidor (minutos)"
+msgstr "TTL de Caché del Servidor (minutos)"
 
 msgctxt "#30663"
 msgid "Server detection notification"
@@ -1125,11 +1125,11 @@ msgstr "Instalar Up Next"
 
 msgctxt "#30688"
 msgid "Up Next is enabled in the settings, however Up Next appears to be disabled. Would you like to enable Up Next now?"
-msgstr "Up Next está activado en los ajustes, sin embargo Up Next parece estar deshabilitado. ¿Quieres activar Up Next ahora?"
+msgstr "Up Next está activado en los ajustes, sin embargo Up Next parece estar deshabilitado. ¿Activar Up Next ahora?"
 
 msgctxt "#30690"
 msgid "From your computer, go to [B]%s[/B] and enter the following code: [B]%s[/B]"
-msgstr "Desde tu ordenador, ve a [B]%s[/B] e introduce el siguiente código: [B]%s[/B]"
+msgstr "Desde el ordenador, ir a [B]%s[/B] e introducir el siguiente código: [B]%s[/B]"
 
 msgctxt "#30691"
 msgid "Use episode thumbnails"
@@ -1145,11 +1145,11 @@ msgstr "Mostrar menú [B]Widgets[/B]"
 
 msgctxt "#30694"
 msgid "Clear Caches"
-msgstr "Limpiar cachés"
+msgstr "Limpiar Cachés"
 
 msgctxt "#30695"
 msgid "Data Cache TTL (minutes)"
-msgstr "TTL de caché de datos (minutos)"
+msgstr "TTL de Caché de Datos (minutos)"
 
 msgctxt "#30696"
 msgid "Clear data cache on refresh"
@@ -1157,7 +1157,7 @@ msgstr "Limpiar caché de datos al actualizar"
 
 msgctxt "#30697"
 msgid "Movies on Deck"
-msgstr "Películas en progreso"
+msgstr "Películas en Progreso"
 
 msgctxt "#30698"
 msgid "TV Shows on Deck"
@@ -1165,23 +1165,23 @@ msgstr "Programas de TV en Deck"
 
 msgctxt "#30699"
 msgid "Recently Released Movies"
-msgstr "Películas estrenadas recientemente"
+msgstr "Películas Estrenadas Recientemente"
 
 msgctxt "#30700"
 msgid "Recently Aired TV Shows"
-msgstr "Programas de TV emitidos recientemente"
+msgstr "Programas de TV Emitidos Recientemente"
 
 msgctxt "#30701"
 msgid "Recently Added Movies"
-msgstr "Películas añadidas recientemente"
+msgstr "Películas Añadidas Recientemente"
 
 msgctxt "#30702"
 msgid "Recently Added TV Shows"
-msgstr "Programas de TV añadidos recientemente"
+msgstr "Programas de TV Añadidos Recientemente"
 
 msgctxt "#30703"
 msgid "Data Cache"
-msgstr "Caché de datos"
+msgstr "Caché de Datos"
 
 msgctxt "#30704"
 msgid "Companion receiver is unable to start due to a port conflict"
@@ -1197,7 +1197,7 @@ msgstr "El receptor complementario se ha detenido"
 
 msgctxt "#30707"
 msgid "Companion Receiver"
-msgstr "Receptor complementario"
+msgstr "Receptor Complementario"
 
 msgctxt "#30708"
 msgid "Enabled"
@@ -1209,7 +1209,7 @@ msgstr "Puerto"
 
 msgctxt "#30710"
 msgid "Kodi's Web Server Settings"
-msgstr "Ajustes del servidor web de Kodi"
+msgstr "Ajustes del Servidor Web de Kodi"
 
 msgctxt "#30711"
 msgid "[COLOR=red]EXPERIMENTAL[/COLOR] - This feature is experimental[CR]Any changes to these settings will require a restart to take effect"
@@ -1225,7 +1225,7 @@ msgstr "Contraseña"
 
 msgctxt "#30714"
 msgid "Main Menu"
-msgstr "Menú principal"
+msgstr "Menú Principal"
 
 msgctxt "#30715"
 msgid "Show [B]myPlex Queue[/B] menu"
@@ -1245,7 +1245,7 @@ msgstr "Mostrar menú [B]Listas de reproducción[/B]"
 
 msgctxt "#30719"
 msgid "Context Menu"
-msgstr "Menú contextual"
+msgstr "Menú Contextual"
 
 msgctxt "#30720"
 msgid "Metadata"
@@ -1273,7 +1273,7 @@ msgstr "¿Confirmar eliminar de la lista de reproducción?"
 
 msgctxt "#30726"
 msgid "Are you sure you want to delete this playlist?"
-msgstr "¿Estás seguro de que quieres eliminar esta lista de reproducción?"
+msgstr "¿Seguro que se quiere eliminar esta lista de reproducción?"
 
 msgctxt "#30727"
 msgid "Notification encoding"
@@ -1293,15 +1293,15 @@ msgstr "Kodi"
 
 msgctxt "#30731"
 msgid "Manage Servers"
-msgstr "Gestionar servidores"
+msgstr "Gestionar Servidores"
 
 msgctxt "#30732"
 msgid "Set as Master"
-msgstr "Establecer como principal"
+msgstr "Establecer como Principal"
 
 msgctxt "#30733"
 msgid "Connection Test Results"
-msgstr "Resultados de la prueba de conexión"
+msgstr "Resultados de la Prueba de Conexión"
 
 msgctxt "#30734"
 msgid "Default to forced subtitles"
@@ -1341,19 +1341,19 @@ msgstr "Personalizar"
 
 msgctxt "#30743"
 msgid "All Artists"
-msgstr "Todos los artistas"
+msgstr "Todos los Artistas"
 
 msgctxt "#30744"
 msgid "All Photos"
-msgstr "Todas las fotos"
+msgstr "Todas las Fotos"
 
 msgctxt "#30745"
 msgid "All Shows"
-msgstr "Todos los programas"
+msgstr "Todos los Programas"
 
 msgctxt "#30746"
 msgid "All Movies"
-msgstr "Todas las películas"
+msgstr "Todas las Películas"
 
 msgctxt "#30747"
 msgid "Preferred lyrics format"
@@ -1381,7 +1381,7 @@ msgstr "Saltando introducción"
 
 msgctxt "#30753"
 msgid "Plex Pass Required"
-msgstr "Se requiere Plex Pass"
+msgstr "Se Requiere Plex Pass"
 
 msgctxt "#30754"
 msgid "Plex powered by LyricFind"
@@ -1397,23 +1397,23 @@ msgstr "Todos los %s"
 
 msgctxt "#30757"
 msgid "All Servers: TV Shows On Deck"
-msgstr "Todos los servidores: Programas de TV en progreso"
+msgstr "Todos los Servidores: Programas de TV en Progreso"
 
 msgctxt "#30758"
 msgid "All Servers: Movies On Deck"
-msgstr "Todos los servidores: Películas en progreso"
+msgstr "Todos los Servidores: Películas en Progreso"
 
 msgctxt "#30759"
 msgid "Recently Added Episodes"
-msgstr "Episodios añadidos recientemente"
+msgstr "Episodios Añadidos Recientemente"
 
 msgctxt "#30760"
 msgid "All Servers: Recently Added Episodes"
-msgstr "Todos los servidores: Episodios añadidos recientemente"
+msgstr "Todos los Servidores: Episodios Añadidos Recientemente"
 
 msgctxt "#30761"
 msgid "All Servers: Recently Added Movies"
-msgstr "Todos los servidores: Películas añadidas recientemente"
+msgstr "Todos los Servidores: Películas Añadidas Recientemente"
 
 msgctxt "#30762"
 msgid "Server name prefix on combined sections"
@@ -1429,7 +1429,7 @@ msgstr "Añadidos recientemente incluidos vistos"
 
 msgctxt "#30765"
 msgid "Composite Playlist"
-msgstr "Lista de reproducción compuesta"
+msgstr "Lista de Reproducción Compuesta"
 
 msgctxt "#30766"
 msgid "Generate a playlist from the information below"
@@ -1445,11 +1445,11 @@ msgstr "Reproducir"
 
 msgctxt "#30769"
 msgid "Item Count"
-msgstr "Cantidad de elementos"
+msgstr "Cantidad de Elementos"
 
 msgctxt "#30770"
 msgid "All Servers"
-msgstr "Todos los servidores"
+msgstr "Todos los Servidores"
 
 msgctxt "#30771"
 msgid "Shuffle"
@@ -1465,7 +1465,7 @@ msgstr "Ninguno"
 
 msgctxt "#30774"
 msgid "Generating Playlist"
-msgstr "Generando lista de reproducción"
+msgstr "Generando Lista de Reproducción"
 
 msgctxt "#30775"
 msgid "This may take a while..."
@@ -1529,7 +1529,7 @@ msgstr "Servidor(es)"
 
 msgctxt "#30790"
 msgid "Combined Sections"
-msgstr "Secciones combinadas"
+msgstr "Secciones Combinadas"
 
 msgctxt "#30791"
 msgid "Search Movies..."
@@ -1545,11 +1545,11 @@ msgstr "Marcar como no visto"
 
 msgctxt "#30794"
 msgid "Library - Movie Sections"
-msgstr "Colección - Secciones de películas"
+msgstr "Colección - Secciones de Películas"
 
 msgctxt "#30795"
 msgid "Library - TV Show Sections"
-msgstr "Colección - Secciones de programas de TV"
+msgstr "Colección - Secciones de Programas de TV"
 
 msgctxt "#30796"
 msgid "Kodi Library"
@@ -1573,7 +1573,7 @@ msgstr "Seguir Viendo"
 
 msgctxt "#30801"
 msgid "Detect Servers"
-msgstr "Detectar servidores"
+msgstr "Detectar Servidores"
 
 msgctxt "#30802"
 msgid "420x420, 320Kbps"
